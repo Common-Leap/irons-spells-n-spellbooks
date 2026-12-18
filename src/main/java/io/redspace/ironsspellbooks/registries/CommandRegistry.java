@@ -12,7 +12,7 @@ import net.minecraft.world.SimpleMenuProvider;
 import net.minecraft.world.inventory.ContainerLevelAccess;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.fml.loading.FMLLoader;
+import io.redspace.ironsspellbooks.compat.fml.FMLLoader;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
 

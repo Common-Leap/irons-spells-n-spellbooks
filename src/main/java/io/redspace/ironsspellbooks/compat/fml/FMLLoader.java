@@ -1,4 +1,4 @@
-package net.neoforged.fml.loading;
+package io.redspace.ironsspellbooks.compat.fml;
 
 import net.fabricmc.loader.api.FabricLoader;
 import net.neoforged.fml.ModList;

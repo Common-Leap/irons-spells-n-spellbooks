@@ -1,6 +1,6 @@
 package io.redspace.ironsspellbooks.mixin;
 
-import net.neoforged.fml.loading.FMLLoader;
+import io.redspace.ironsspellbooks.compat.fml.FMLLoader;
 import org.objectweb.asm.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
 import org.spongepowered.asm.mixin.extensibility.IMixinInfo;

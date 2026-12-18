@@ -17,9 +17,9 @@ import net.minecraft.world.phys.Vec2;
 
 public class ShieldRenderer extends EntityRenderer<ShieldEntity, ShieldRenderer.ShieldRenderState> {
     public static final Identifier SPECTRAL_OVERLAY_TEXTURE = Identifier.fromNamespaceAndPath(
-            IronsSpellbooks.MODID, "textures/entity/shield/shield_overlay.png");
+            IronsSpellbooks.MODID, "textures/entity/spell_shield/shield_overlay.png");
     private static final Identifier TRIM_TEXTURE = Identifier.fromNamespaceAndPath(
-            IronsSpellbooks.MODID, "textures/entity/shield/shield_trim.png");
+            IronsSpellbooks.MODID, "textures/entity/spell_shield/shield_trim.png");
     private static final int COLOR = RenderHelper.colorf(.65f, .65f, .65f);
     private final ShieldModel model;
     private final ShieldTrimModel trimModel;
