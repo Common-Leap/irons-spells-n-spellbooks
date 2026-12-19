@@ -20,6 +20,7 @@ import net.minecraft.world.entity.Avatar;
 import net.minecraft.world.entity.HumanoidArm;
 import net.minecraft.world.entity.player.Player;
 
+import io.redspace.ironsspellbooks.config.ClientConfigs;
 import static io.redspace.ironsspellbooks.config.ClientConfigs.SHOW_FIRST_PERSON_ARMS;
 import static io.redspace.ironsspellbooks.config.ClientConfigs.SHOW_FIRST_PERSON_ITEMS;
 
@@ -54,8 +55,8 @@ public class AnimationHelper {
             }
         };
         animation.triggerAnimation(rawAnimation);
-        boolean arms = SHOW_FIRST_PERSON_ARMS.get();
-        boolean items = SHOW_FIRST_PERSON_ITEMS.get();
+        boolean arms = ClientConfigs.safeGet(SHOW_FIRST_PERSON_ARMS);
+        boolean items = ClientConfigs.safeGet(SHOW_FIRST_PERSON_ITEMS);
         animation.setFirstPersonMode(arms || items ? FirstPersonMode.THIRD_PERSON_MODEL : FirstPersonMode.DISABLED);
         animation.setFirstPersonConfiguration(new FirstPersonConfiguration(arms, arms, items, items));
         layer.adjustment.resetFadeOut();

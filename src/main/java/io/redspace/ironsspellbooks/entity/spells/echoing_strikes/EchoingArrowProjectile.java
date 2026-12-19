@@ -47,6 +47,10 @@ public class EchoingArrowProjectile extends MagicArrowProjectile implements NoKn
         if (tickCount == SPAWN_DELAY) {
             this.setInvisible(false);
             this.stopEntityHoming();
+            if (lastHomingPosition == null) {
+                discard();
+                return;
+            }
             Vec3 trajectory = lastHomingPosition.subtract(this.position()).normalize();
             this.setDeltaMovement(trajectory.scale(2));
             this.playSound(SoundRegistry.ECHOING_STRIKE.value(), 1.5f, Utils.random.nextIntBetweenInclusive(8, 12) * .1f);

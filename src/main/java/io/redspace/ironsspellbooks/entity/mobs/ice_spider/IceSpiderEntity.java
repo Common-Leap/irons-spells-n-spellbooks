@@ -124,8 +124,7 @@ public class IceSpiderEntity extends AbstractSpellCastingMob implements Enemy, I
                 //abdomen
                 new IceSpiderPartEntity(this, TORSO_OFFSET.add(0, 0, -20), 1.75f, 1.5f)
         };
-        // The native parent and part constructors already reserve consecutive IDs from this level.
-        this.setId(getId());
+        // The server gives this mob and its parts consecutive ids here. A client has no id until setId is called.
         this.moveControl = createMoveControl();
         setSatiation(0);
     }

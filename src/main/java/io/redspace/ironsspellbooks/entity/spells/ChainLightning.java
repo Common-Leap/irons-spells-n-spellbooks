@@ -55,6 +55,10 @@ public class ChainLightning extends AbstractMagicProjectile {
     @Override
     public void tick() {
         super.tick();
+        if (!this.level().isClientSide() && initialVictim == null) {
+            discard();
+            return;
+        }
         int f = tickCount - 1;
         if (!this.level().isClientSide() && f % 6 == 0) {
             if (f == 0 && !allVictims.contains(initialVictim)) {

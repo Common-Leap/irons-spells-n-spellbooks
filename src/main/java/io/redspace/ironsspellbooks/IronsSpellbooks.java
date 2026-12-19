@@ -48,6 +48,10 @@ public class IronsSpellbooks implements ModInitializer {
         // items are constructed at registration and hold fluids, blocks and entity types by then; those register first
         FluidRegistry.register(eventBus);
         BlockRegistry.register(eventBus);
+        // these reuse vanilla block entities, which only accept the vanilla blocks by default
+        net.minecraft.world.level.block.entity.BlockEntityTypes.VAULT.addValidBlock(BlockRegistry.BONE_VAULT_BLOCK.get());
+        net.minecraft.world.level.block.entity.BlockEntityTypes.VAULT.addValidBlock(BlockRegistry.CINDEROUS_VAULT_BLOCK.get());
+        net.minecraft.world.level.block.entity.BlockEntityTypes.CHISELED_BOOKSHELF.addValidBlock(BlockRegistry.WISEWOOD_CHISELLED_BOOKSHELF.get());
         EntityRegistry.register(eventBus);
         ItemRegistry.register(eventBus);
         AttributeRegistry.register();
